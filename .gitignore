@@ -1,8 +1,8 @@
 *.c
-/temp
-/include
-/Lib
-/Scripts
+temp/
+include/
+Lib/
+Scripts/
 pycache/
 pyvenv.cfg
-/models
+models/
